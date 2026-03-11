@@ -1,0 +1,65 @@
+body {
+font-family: arial, sans-serif;
+margin: 0;
+background-color: #F5BD00;
+}
+
+header {
+background-color: #222;
+color: white;
+text-align: center;
+padding: 15px;
+}
+
+footer {
+background-color: #222;
+color: white;
+text-align: center;
+padding: 10px;
+}
+
+/*contenedor flex*/
+
+.contenedor-productos { 
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+padding: 29px;}
+
+/*tarjeta de productos*/
+
+.producto { 
+	background-color: white;
+	width: 200px;
+	padding: 15px;
+	border-radius: 8px;
+	text-align: center;
+	box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+	}
+
+	.producto img { 
+		width: 100%;
+		border-radius: 5px;
+	 }
+
+	 .precio {
+	 	font-weight: bold;
+	 	color: #2c7a2c;
+	 	font-size: 18px;
+	 }
+
+	 /*boton*/
+
+	 button {
+	 	background-color: #222;
+	 	color: white;
+	 	border: none;
+	 	padding: 8px 12px;
+	 	border-radius: 5px;
+	 	cursor: pointer;
+	 }
+
+	 button:hover {
+	 	background-color: #444;
+	 }
